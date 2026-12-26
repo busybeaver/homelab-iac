@@ -1,0 +1,5 @@
+{
+  "$schema": "https://raw.githubusercontent.com/editorconfig-checker/editorconfig-checker/v4.1.0/.editorconfig-checker.schema.json",
+  "IgnoreDefaults": true,
+  "Exclude": ["^\\.idea/", "\\.sha256$", "\\.sha256\\.sig$"]
+}
