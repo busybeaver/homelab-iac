@@ -28,6 +28,6 @@ jobs:
     uses: busybeaver/homelab-shared/.github/workflows/general.yaml@1ef26117f1d023085d9e331455bab480217515c3 # v1.1.68
     with:
       lintTypescript: true
-      filterRegexExlude: '.*Pulumi\.production\.yaml|.*data/.*|.*state/.*|.*\.git-crypt/.*'
+      filterRegexExclude: '.*Pulumi\.production\.yaml|.*data/.*|.*state/.*|.*\.git-crypt/.*'
     secrets:
       GITGUARDIAN_API_KEY: ${{ secrets.GITGUARDIAN_API_KEY }}
